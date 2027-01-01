@@ -1,0 +1,3 @@
+Card reading uses tesseract.js 7.0.0 (Apache-2.0) and tesseract.js-core (Apache-2.0).
+eng.traineddata comes from the Tesseract OCR project (tessdata, Apache-2.0), packaged as @tesseract.js-data/eng (MIT).
+Everything here runs on the phone. Nothing is sent anywhere.
